@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Env files
+trade-bot/.env
+
+# Logs and runtime data
+trade-bot/logs/
+
+# OS
+.DS_Store
+Thumbs.db

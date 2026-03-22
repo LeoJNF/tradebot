@@ -1,0 +1,63 @@
+mode: paper   # paper | live
+symbol: BTCUSDT
+
+universe:
+  mode: top_volume   # top_volume | list
+  top_n: 20
+  quote_asset: USDT
+  exclude_symbols:
+    - USDCUSDT
+    - BUSDUSDT
+    - TUSDUSDT
+    - FDUSDUSDT
+    - DAIUSDT
+    - USDPUSDT
+    - USDSUSDT
+    - USDDUSDT
+    - USD1USDT
+    - UUSDT
+    - EURUSDT
+    - BRLUSDT
+    - TRYUSDT
+    - IDRTUSDT
+    - BVNDUSDT
+    - AUDUSDT
+    - USDTUSDT
+  exclude_contains:
+    - USD1
+    - USDP
+    - USDS
+    - USDD
+    - UPUSDT
+    - DOWNUSDT
+    - BULL
+    - BEAR
+
+dca:
+  enabled: false
+  amount_usdt: 1.0
+  interval_hours: 24
+
+intraday:
+  enabled: true
+  timeframe: "5m"
+  ema_fast: 9
+  ema_slow: 21
+  ema_trend: 200
+  trade_amount_usdt: 1.0
+  max_trades_per_day: 2
+  stop_loss_pct: 0.6
+  take_profit_pct: 0.8
+  use_trend_filter: false
+  max_open_positions: 8
+  max_symbols: 20
+  refresh_universe_minutes: 60
+
+risk:
+  max_daily_loss_usdt: 1.0
+  cooldown_minutes_after_trade: 30
+
+ui:
+  enabled: true
+  host: "127.0.0.1"
+  port: 8000
